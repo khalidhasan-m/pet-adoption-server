@@ -1,3 +1,8 @@
 node_modules/
 .env
 .DS_Store
+._*
+AGENTS.md
+CLAUDE.md
+.agents/
+.cursorrules
