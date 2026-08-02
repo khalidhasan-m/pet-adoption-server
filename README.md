@@ -4,10 +4,12 @@ RESTful backend service for **PawfectMatch** built using **Node.js**, **Express.
 
 ---
 
-## 🔗 Repositories
+## 🔗 Live API & Repositories
 
-- **Server Repo**: [GitHub - pet-adoption-server](https://github.com/)
-- **Client Repo**: [GitHub - pet-adoption-client](https://github.com/)
+- **Live Backend API**: [https://pet-adoption-server-gxpn.onrender.com](https://pet-adoption-server-gxpn.onrender.com)
+- **Live Frontend**: [https://pet-adoption-client-gamma.vercel.app/](https://pet-adoption-client-gamma.vercel.app/)
+- **Server Repo**: [GitHub - pet-adoption-server](https://github.com/khalidhasan-m/pet-adoption-server)
+- **Client Repo**: [GitHub - pet-adoption-client](https://github.com/khalidhasan-m/pet-adoption-client)
 
 ---
 
