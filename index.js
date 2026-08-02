@@ -8,7 +8,7 @@ import petRoutes from "./routes/pets.js";
 import adoptionRoutes from "./routes/adoptions.js";
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 5050;
 
 // CORS - must be before routes
 app.use(
